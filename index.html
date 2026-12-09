@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#000000" />
+    <title>Centauro Run Experience - Showroom Imersivo</title>
+    <meta name="description" content="Showroom virtual imersivo de tênis de corrida em realidade mista para Meta Quest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div id="loading-screen">
+      <div class="loading-content">
+        <div class="logo">
+          <div class="logo-mark"></div>
+          <div class="logo-text">CENTAURO</div>
+        </div>
+        <h1>RUN EXPERIENCE</h1>
+        <div class="loading-progress">
+          <div class="progress-bar"></div>
+        </div>
+        <div id="loading-text">Carregando experiência...</div>
+      </div>
+    </div>
+
+    <div id="xr-not-supported" class="hidden">
+      <div class="xr-not-supported-content">
+        <h2>WebXR não suportado</h2>
+        <p>Este navegador não suporta WebXR. A experiência será executada em modo 3D convencional.</p>
+        <button id="continue-desktop">Continuar em 3D</button>
+      </div>
+    </div>
+
+    <div id="entry-screen" class="ui-overlay hidden">
+      <div class="entry-content">
+        <div class="brand">
+          <div class="logo-mark"></div>
+          <h1>CENTAURO</h1>
+        </div>
+        <h2>RUN EXPERIENCE</h2>
+        <p class="tagline">Showroom imersivo de tênis de corrida em realidade mista</p>
+        <div class="entry-buttons">
+          <button id="btn-enter-vr" class="btn-primary">Entrar em VR</button>
+          <button id="btn-enter-mr" class="btn-secondary">Realidade Mista</button>
+          <button id="btn-enter-desktop" class="btn-secondary">Modo Desktop</button>
+        </div>
+        <div class="xr-status">
+          <span id="xr-ar-badge"></span>
+          <span id="xr-vr-badge"></span>
+        </div>
+      </div>
+    </div>
+    <div id="main-ui" class="ui-overlay hidden">
+      <div class="ui-container">
+        <div class="ui-top">
+          <div class="ui-logo"><div class="logo-mark"></div><span>RUN EXPERIENCE</span></div>
+          <div class="ui-modes">
+            <button id="btn-mode-ar" class="mode-btn" title="Realidade Mista">AR</button>
+            <button id="btn-mode-vr" class="mode-btn" title="Realidade Virtual">VR</button>
+            <button id="btn-map" class="mode-btn" title="Mapa do Showroom">🗺️</button>
+          </div>
+        </div>
+        <div id="product-panel" class="product-panel hidden">
+          <div class="panel-header"><h3 id="product-name">Nome do Tênis</h3><button id="btn-close-panel">✕</button></div>
+          <div class="panel-content">
+            <div class="product-image" id="product-image"></div>
+            <div class="product-details">
+              <p id="product-brand">Marca</p>
+              <p id="product-category">Categoria</p>
+              <p id="product-description">Descrição</p>
+              <div class="product-specs">
+                <div class="spec-item"><span class="spec-label">Peso:</span> <span id="product-weight">-</span></div>
+                <div class="spec-item"><span class="spec-label">Drop:</span> <span id="product-drop">-</span></div>
+                <div class="spec-item"><span class="spec-label">Amortecimento:</span> <span id="product-cushioning">-</span></div>
+              </div>
+              <div class="product-technologies" id="product-technologies"></div>
+              <div class="product-actions">
+                <button id="btn-view-store" class="btn-store hidden">Ver na Centauro</button>
+                <button id="btn-inspect-3d" class="btn-inspect">Inspecionar em 3D</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="tech-panel" class="tech-panel hidden">
+          <div class="panel-header"><h3 id="tech-name">Tecnologia</h3><button id="btn-close-tech">✕</button></div>
+          <div class="panel-content">
+            <p id="tech-description"></p>
+            <div id="tech-benefits"></div>
+            <button id="btn-explode-view">Visualização Explodida</button>
+          </div>
+        </div>
+        <div class="ui-bottom">
+          <div class="nav-item" data-area="entrada"><span class="nav-icon">🏁</span><span class="nav-label">Entrada</span></div>
+          <div class="nav-item" data-area="destaques"><span class="nav-icon">⭐</span><span class="nav-label">Destaques</span></div>
+          <div class="nav-item" data-area="treino"><span class="nav-icon">🏃</span><span class="nav-label">Treino</span></div>
+          <div class="nav-item" data-area="longa"><span class="nav-label">Longa Distância</span></div>
+          <div class="nav-item" data-area="competicao"><span class="nav-icon">🏆</span><span class="nav-label">Competição</span></div>
+          <div class="nav-item" data-area="carbono"><span class="nav-icon">🔥</span><span class="nav-label">Placa de Carbono</span></div>
+          <div class="nav-item" data-area="tecnologias"><span class="nav-icon">⚡</span><span class="nav-label">Tecnologias</span></div>
+          <div class="nav-item" data-area="comparacao"><span class="nav-icon">⚖️</span><span class="nav-label">Comparar</span></div>
+        </div>
+      </div>
+    </div>
+    <div id="comparison-panel" class="comparison-panel hidden">
+      <div class="panel-header"><h3>Comparador de Tênis</h3><button id="btn-close-comparison">✕</button></div>
+      <div class="comparison-content">
+        <div class="comparison-sneakers" id="comparison-sneakers"></div>
+        <div class="comparison-table">
+          <table>
+            <thead><tr><th>Atributo</th><th>Tênis 1</th><th>Tênis 2</th><th>Tênis 3</th></tr></thead>
+            <tbody id="comparison-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

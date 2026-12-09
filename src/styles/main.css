@@ -1,0 +1,269 @@
+﻿/* ========================================
+   CENTAURO RUN EXPERIENCE — Estilos
+   ======================================== */
+
+:root {
+  --centauro-black: #0a0a0a;
+  --centauro-graphite: #1a1a1a;
+  --centauro-white: #ffffff;
+  --centauro-orange: #ff6b00;
+  --centauro-orange-dark: #e55a00;
+  --centauro-gray: #888888;
+  --centauro-holographic: rgba(0, 255, 255, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--centauro-black);
+  color: var(--centauro-white);
+  font-family: '"'"'Segoe UI'"'"', Roboto, Helvetica, Arial, sans-serif;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+}
+
+#canvas-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* ===== Loading Screen ===== */
+#loading-screen {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: var(--centauro-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  flex-direction: column;
+}
+
+.loading-content {
+  text-align: center;
+}
+
+.logo {
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.logo-mark {
+  width: 48px;
+  height: 48px;
+  background: conic-gradient(from 0deg, var(--centauro-orange), #ff8c00, var(--centauro-orange));
+  border-radius: 50%;
+  box-shadow: 0 0 30px rgba(255, 107, 0, 0.4);
+  animation: logoPulse 2s ease-in-out infinite;
+}
+
+.logo-text {
+  margin-top: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--centauro-white);
+}
+
+.loading-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.loading-progress {
+  width: 300px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  margin: 1.5rem 0;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background: var(--centauro-orange);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 107, 0, 0.6);
+}
+
+#loading-text {
+  font-size: 0.9rem;
+  color: var(--centauro-gray);
+  letter-spacing: 0.05em;
+}
+
+@keyframes logoPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+}
+
+/* ===== UI Overlays ===== */
+.ui-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: auto;
+  z-index: 100;
+  display: none;
+}
+
+.ui-overlay.hidden {
+  display: none !important;
+}
+
+/* ===== Entry Screen ===== */
+#entry-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, var(--centauro-graphite) 0%, var(--centauro-black) 100%);
+}
+
+.entry-content {
+  text-align: center;
+  max-width: 600px;
+  padding: 2rem;
+  pointer-events: auto;
+}
+
+.brand {
+  display: inline-block;
+  margin-bottom: 2rem;
+}
+
+.brand .logo-mark {
+  width: 64px;
+  height: 64px;
+  background: conic-gradient(from 0deg, var(--centauro-orange), #ff8c00, var(--centauro-orange));
+  border-radius: 50%;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 0 40px rgba(255, 107, 0, 0.5);
+}
+
+.brand h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--centauro-white);
+}
+
+.entry-content h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #fff 0%, var(--centauro-orange) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: var(--centauro-gray);
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.entry-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  pointer-events: auto;
+}
+
+.btn-primary {
+  background: var(--centauro-orange);
+  color: var(--centauro-white);
+  box-shadow: 0 4px 20px rgba(255, 107, 0, 0.4);
+}
+
+.btn-primary:hover {
+  background: var(--centauro-orange-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(255, 107, 0, 0.6);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--centauro-white);
+  border: 2px solid var(--centauro-white);
+}
+
+.btn-secondary:hover {
+  background: var(--centauro-white);
+  color: var(--centauro-black);
+}
+
+.xr-status {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: var(--centauro-gray);
+}
+
+.xr-status span {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ===== XR Not Supported ===== */
+#xr-not-supported {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--centauro-black);
+}
+
+.xr-not-supported-content {
+  text-align: center;
+  padding: 2rem;
+  max-width: 400px;
+}
+
+.xr-not-supported-content h2 {
+  color: var(--centauro-orange);
+  margin-bottom: 1rem;
+}
+
+.xr-not-supported-content p {
+  color: var(--centauro-gray);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}

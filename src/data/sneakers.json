@@ -1,0 +1,318 @@
+﻿{
+  "sneakers": [
+    {
+      "id": "nike-zoomx-vaporfly-next",
+      "nome": "Nike ZoomX Vaporfly Next% 3",
+      "marca": "Nike",
+      "categoria": "competicao",
+      "imagem": "/public/images/placeholders/nike-vaporfly.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de competencia projetado para desempenho em corridas de rua, com espuma ZoomX e placa de fibra de carbono para propulsao.",
+      "uso": "Corridas de competicao, provas de 10k a maratona",
+      "amortecimento": "ZoomX (espuma leve de alta resposta)",
+      "entressola": "Espuma ZoomX com placa de fibra de carbono full-length",
+      "solado": "Borracha leve estrategica no antepe e calcanhar",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Placa de fibra de carbono", "Espuma ZoomX", "Cabedal Atomknit"],
+      "diferenciais": ["Retorno de energia elevado", "Leveza extrema", "Design aerodinamico"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "zoomx",
+          "nome": "Espuma ZoomX",
+          "descricao": "Espuma leve desenvolvida pela Nike que oferece alto retorno de energia e amortecimento responsivo.",
+          "beneficios": ["Amortecimento leve", "Alto retorno de energia", "Resposta rapida a cada passada"],
+          "regiao": "entressola"
+        },
+        {
+          "id": "placa-carbono",
+          "nome": "Placa de Fibra de Carbono",
+          "descricao": "Placa full-length em fibra de carbono que proporciona propulsao e estabilidade durante a corrida.",
+          "beneficios": ["Propulsao para frente", "Estabilidade no antepe", "Reducao de fadiga muscular"],
+          "regiao": "entressola"
+        }
+      ]
+    },
+    {
+      "id": "adidas-adizero-adios-pro",
+      "nome": "Adidas Adizero Adios Pro 4",
+      "marca": "Adidas",
+      "categoria": "competicao",
+      "imagem": "/public/images/placeholders/adidas-adios.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de competencia com tecnologia Lightstrike Pro para corridas de alta velocidade.",
+      "uso": "Competicoes de rua, treinos rapidos",
+      "amortecimento": "Lightstrike Pro",
+      "entressola": "Espuma Lightstrike Pro com EnergyTORSION 2.0",
+      "solado": "Continental Rubber para aderencia",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["EnergyTORSION 2.0", "Espuma Lightstrike Pro", "Cabedal Celermesh"],
+      "diferenciais": ["Estabilidade torsional", "Aderencia em molhado e seco", "Resposta explosiva"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "lightstrike-pro",
+          "nome": "Espuma Lightstrike Pro",
+          "descricao": "Espuma de alta performance da Adidas que combina leveza com amortecimento responsivo.",
+          "beneficios": ["Leveza", "Resposta rapida", "Conforto em longas distancias"],
+          "regiao": "entressola"
+        },
+        {
+          "id": "energetorsion",
+          "nome": "EnergyTORSION 2.0",
+          "descricao": "Sistema de estabilidade com hastes de carbono que conectam antepe e calcanhar.",
+          "beneficios": ["Estabilidade", "Transferencia de energia", "Suporte no meio do pe"],
+          "regiao": "meio do pe"
+        }
+      ]
+    },
+    {
+      "id": "asics-metaspeed-edge",
+      "nome": "Asics Metaspeed Edge+",
+      "marca": "Asics",
+      "categoria": "carbono",
+      "imagem": "/public/images/placeholders/asics-metaspeed.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis com placa de carbono e espuma FF Blast+ para corredores que buscam eficiencia na passada.",
+      "uso": "Corridas rapidas, competicoes de media e longa distancia",
+      "amortecimento": "FF Blast+",
+      "entressola": "Espuma FF Blast+ com placa de carbono",
+      "solado": "ASICS Lite Rubber",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Placa de carbono", "Espuma FF Blast+", "Tecnologia Guidesole"],
+      "diferenciais": ["Economia de energia", "Estabilidade lateral", "Conforto prolongado"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "ff-blast-plus",
+          "nome": "Espuma FF Blast+",
+          "descricao": "Espuma leve e responsiva da Asics que oferece amortecimento com retorno de energia.",
+          "beneficios": ["Amortecimento macio", "Retorno de energia", "Durabilidade"],
+          "regiao": "entressola"
+        },
+        {
+          "id": "guidesole",
+          "nome": "Tecnologia Guidesole",
+          "descricao": "Curvatura da entressola que reduz a carga na panturrilha e melhora a eficiencia da passada.",
+          "beneficios": ["Menos fadiga na panturrilha", "Passada mais eficiente", "Transicao suave"],
+          "regiao": "entressola"
+        }
+      ]
+    },
+    {
+      "id": "mizuno-wave-rebellion",
+      "nome": "Mizuno Wave Rebellion Pro 2",
+      "marca": "Mizuno",
+      "categoria": "carbono",
+      "imagem": "/public/images/placeholders/mizuno-rebellion.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de competencia com tecnologia Wave Plate e espuma Mizuno Enerzy para velocidade.",
+      "uso": "Competicoes, treinos intervalados",
+      "amortecimento": "Mizuno Enerzy",
+      "entressola": "Espuma Mizuno Enerzy com Wave Plate",
+      "solado": "Borracha de alta abrasao",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Wave Plate", "Espuma Mizuno Enerzy", "Geometria de rocker acentuada"],
+      "diferenciais": ["Propulsao agressiva", "Estabilidade direcional", "Leveza"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "mizuno-enerzy",
+          "nome": "Espuma Mizuno Enerzy",
+          "descricao": "Espuma macia e responsiva que oferece excelente retorno de energia e conforto.",
+          "beneficios": ["Maciez", "Retorno de energia", "Absorcao de impacto"],
+          "regiao": "entressola"
+        },
+        {
+          "id": "wave-plate",
+          "nome": "Wave Plate",
+          "descricao": "Placa em forma de onda que dispersa o impacto e fornece estabilidade e propulsao.",
+          "beneficios": ["Estabilidade", "Dispersao de impacto", "Propulsao"],
+          "regiao": "meio do pe"
+        }
+      ]
+    },
+    {
+      "id": "new-balance-fuelcell-supercomp",
+      "nome": "New Balance FuelCell SuperComp Elite v4",
+      "marca": "New Balance",
+      "categoria": "carbono",
+      "imagem": "/public/images/placeholders/nb-supercomp.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de elite com espuma FuelCell e placa de carbono para maxima performance em competicoes.",
+      "uso": "Maratonas, competicoes de elite",
+      "amortecimento": "FuelCell",
+      "entressola": "Espuma FuelCell com placa de carbono",
+      "solado": "Borracha NDurance",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Placa de carbono", "Espuma FuelCell", "Cabedal FantomFit"],
+      "diferenciais": ["Maxima resposta", "Conforto de elite", "Ajuste preciso"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "fuelcell",
+          "nome": "Espuma FuelCell",
+          "descricao": "Espuma proprietaria da New Balance que oferece propulsao e amortecimento avancado.",
+          "beneficios": ["Propulsao", "Amortecimento responsivo", "Leveza"],
+          "regiao": "entressola"
+        }
+      ]
+    },
+    {
+      "id": "asics-gel-kayano",
+      "nome": "Asics GEL-Kayano 31",
+      "marca": "Asics",
+      "categoria": "treino",
+      "imagem": "/public/images/placeholders/asics-kayano.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de treino diario com estabilidade avancada e amortecimento GEL para longas distancias.",
+      "uso": "Treino diario, corridas longas, estabilidade",
+      "amortecimento": "GEL + FF Blast+ ECO",
+      "entressola": "Espuma FF Blast+ ECO com tecnologia 4D GUIDANCE SYSTEM",
+      "solado": "AHAR+ (borracha de alta durabilidade)",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Tecnologia GEL", "4D GUIDANCE SYSTEM", "Espuma FF Blast+ ECO"],
+      "diferenciais": ["Estabilidade superior", "Amortecimento confiavel", "Durabilidade"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "gel",
+          "nome": "Tecnologia GEL",
+          "descricao": "Amortecimento em silicone que absorve impactos e reduz o estresse nas articulacoes.",
+          "beneficios": ["Absorcao de impacto", "Conforto", "Protecao articular"],
+          "regiao": "calcanhar e antepe"
+        },
+        {
+          "id": "guidance-system",
+          "nome": "4D GUIDANCE SYSTEM",
+          "descricao": "Sistema de estabilidade que guia o pe durante a passada, reduzindo a pronacao excessiva.",
+          "beneficios": ["Estabilidade", "Alinhamento da passada", "Suporte para pes pronados"],
+          "regiao": "meio do pe e calcanhar"
+        }
+      ]
+    },
+    {
+      "id": "mizuno-wave-rider",
+      "nome": "Mizuno Wave Rider 28",
+      "marca": "Mizuno",
+      "categoria": "treino",
+      "imagem": "/public/images/placeholders/mizuno-rider.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de treino diario equilibrado com tecnologia Wave para amortecimento e estabilidade.",
+      "uso": "Treino diario, corridas curtas e medias",
+      "amortecimento": "Mizuno Enerzy + Wave Plate",
+      "entressola": "Espuma Mizuno Enerzy com Wave Plate",
+      "solado": "Borracha X10",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Wave Plate", "Espuma Mizuno Enerzy", "Cabedal respirável"],
+      "diferenciais": ["Equilibrio entre amortecimento e resposta", "Durabilidade", "Conforto"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "wave-plate-rider",
+          "nome": "Wave Plate",
+          "descricao": "Placa em forma de onda que dispersa o impacto e fornece estabilidade.",
+          "beneficios": ["Estabilidade", "Dispersao de impacto", "Durabilidade"],
+          "regiao": "meio do pe"
+        }
+      ]
+    },
+    {
+      "id": "olympus-knit-drive",
+      "nome": "Olympikus Knit Drive",
+      "marca": "Olympikus",
+      "categoria": "treino",
+      "imagem": "/public/images/placeholders/olympus-knit.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de treino nacional com tecnologia Eleva+ e cabedal em malha para conforto no dia a dia.",
+      "uso": "Treino diario, caminhadas, academia",
+      "amortecimento": "Espuma Eleva+",
+      "entressola": "Espuma Eleva+",
+      "solado": "Borracha antiderrapante",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Espuma Eleva+", "Cabedal Knit", "Produto nacional"],
+      "diferenciais": ["Custo-beneficio", "Conforto", "Disponibilidade no Brasil"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "eleva-plus",
+          "nome": "Espuma Eleva+",
+          "descricao": "Espuma proprietaria da Olympikus que oferece amortecimento e retorno de energia.",
+          "beneficios": ["Amortecimento", "Leveza", "Custo-beneficio"],
+          "regiao": "entressola"
+        }
+      ]
+    },
+    {
+      "id": "puma-deviate-nitro",
+      "nome": "Puma Deviate Nitro Elite 3",
+      "marca": "Puma",
+      "categoria": "carbono",
+      "imagem": "/public/images/placeholders/puma-deviate.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis de competencia com espuma Nitro Elite e placa de carbono para velocidade maxima.",
+      "uso": "Competicoes, treinos rapidos",
+      "amortecimento": "Nitro Elite",
+      "entressola": "Espuma Nitro Elite com placa de carbono Pumagrip",
+      "solado": "Pumagrip ATR",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Espuma Nitro Elite", "Placa de carbono", "Cabedal em malha tecnica"],
+      "diferenciais": ["Resposta explosiva", "Leveza", "Aderencia"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "nitro-elite",
+          "nome": "Espuma Nitro Elite",
+          "descricao": "Espuma infundida com nitrogenio que oferece leveza e resposta superior.",
+          "beneficios": ["Leveza extrema", "Retorno de energia", "Resposta rapida"],
+          "regiao": "entressola"
+        }
+      ]
+    },
+    {
+      "id": "asics-novablast",
+      "nome": "Asics Novablast 5",
+      "marca": "Asics",
+      "categoria": "longa",
+      "imagem": "/public/images/placeholders/asics-novablast.jpg",
+      "modelo3d": "/public/models/placeholders/sneaker-placeholder.glb",
+      "descricao": "Tenis para longas distancias com espuma FF Blast+ ECO para amortecimento macio e duravel.",
+      "uso": "Longas distancias, treinos de volume",
+      "amortecimento": "FF Blast+ ECO",
+      "entressola": "Espuma FF Blast+ ECO",
+      "solado": "AHAR",
+      "peso": "Nao informado",
+      "drop": "Nao informado",
+      "especiais": ["Espuma FF Blast+ ECO", "Geometria de rocker", "Cabedal em malha"],
+      "diferenciais": ["Conforto em longas distancias", "Amortecimento macio", "Sustentabilidade (espuma ECO)"],
+      "linkCentauro": null,
+      "tecnologias": [
+        {
+          "id": "ff-blast-eco",
+          "nome": "Espuma FF Blast+ ECO",
+          "descricao": "Espuma com conteudo de origem biologica que oferece amortecimento com menor impacto ambiental.",
+          "beneficios": ["Amortecimento", "Sustentabilidade", "Conforto duradouro"],
+          "regiao": "entressola"
+        }
+      ]
+    },
+  "categorias": [
+    { "id": "entrada", "nome": "Entrada", "descricao": "Bem-vindo ao showroom" },
+    { "id": "destaques", "nome": "Destaques da Temporada", "descricao": "Os modelos mais desejados do momento" },
+    { "id": "treino", "nome": "Treino Diario", "descricao": "Conforto e durabilidade para o dia a dia" },
+    { "id": "longa", "nome": "Longas Distancias", "descricao": "Amortecimento para quilometros e mais quilometros" },
+    { "id": "competicao", "nome": "Competicao", "descricao": "Velocidade para o dia da prova" },
+    { "id": "carbono", "nome": "Placa de Carbono", "descricao": "Tecnologia de propulsao para desempenho maximo" },
+    { "id": "tecnologias", "nome": "Tecnologias", "descricao": "Entenda as inovacoes por tras de cada tenis" },
+    { "id": "comparacao", "nome": "Comparacao", "descricao": "Compare modelos lado a lado" }
+  ]
+}
